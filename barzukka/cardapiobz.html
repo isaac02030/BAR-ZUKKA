@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio - Bar Zukka</title>
+  <!-- Link Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #8B0000;
+      color: #fff;
+    }
+
+    .cardapio-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .cardapio-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .cardapio-section h2 {
+      color: #FFD700;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .cardapio-section p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto 50px;
+      text-align: justify;
+    }
+
+    .cardapio-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin-bottom: 50px;
+    }
+
+    .card {
+      background: #700000;
+      border-radius: 25px;
+      padding: 25px 20px;
+      width: 250px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    }
+
+    .card h3 {
+      color: #FFD700;
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      color: #fff;
+    }
+
+    .card ul li {
+      margin-bottom: 10px;
+    }
+
+    .btn-cardapio {
+      display: inline-block;
+      background-color: #FFD700;
+      color: #8B0000;
+      padding: 12px 30px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+
+    .btn-cardapio:hover {
+      background-color: #fff;
+      color: #8B0000;
+    }
+
+    /* Botão Voltar ao Início Fixo */
+    .btn-voltar-fixo {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #FFD700;
+      color: #8B0000;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 15px 18px;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: 0.3s;
+      z-index: 1000;
+    }
+
+    .btn-voltar-fixo:hover {
+      background-color: #fff;
+      color: #8B0000;
+    }
+
+    /* Redes sociais fixas */
+    .social-fixed {
+      position: fixed;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      z-index: 1000;
+    }
+
+    .social-fixed a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 45px;
+      height: 45px;
+      background-color: #FFD700;
+      color: #8B0000;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .social-fixed a:hover {
+      background-color: #fff;
+      color: #8B0000;
+    }
+
+    /* Responsividade */
+    @media (max-width: 900px) {
+      .cardapio-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .social-fixed {
+        top: auto;
+        bottom: 80px;
+        left: 20px;
+        flex-direction: row;
+        transform: none;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .cardapio-section h2 {
+        font-size: 2rem;
+      }
+
+      .cardapio-section p {
+        font-size: 1rem;
+      }
+
+      .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- Seção Cardápio -->
+  <section id="cardapio" class="cardapio-section">
+    <div class="container">
+      <h2>Nosso Cardápio</h2>
+      <p>
+        Descubra algumas das nossas especialidades e criações exclusivas do Bar Zukka. 
+        Cada prato é preparado com cuidado, sabor e amor!
+      </p>
+
+      <!-- Cards de categorias -->
+      <div class="cardapio-cards">
+        <!-- Entradas -->
+        <article class="card">
+          <h3>Entradas</h3>
+          <ul>
+            <li>Bruschetta de Tomate - 6€</li>
+            <li>Batata Rústica - 5€</li>
+            <li>Mix de Azeitonas - 4€</li>
+          </ul>
+        </article>
+
+        <!-- Pratos Principais -->
+        <article class="card">
+          <h3>Pratos Principais</h3>
+          <ul>
+            <li>Frango Grelhado com Ervas - 12€</li>
+            <li>Peixe do Dia - 14€</li>
+            <li>Risoto de Cogumelos - 11€</li>
+          </ul>
+        </article>
+
+        <!-- Sobremesas -->
+        <article class="card">
+          <h3>Sobremesas</h3>
+          <ul>
+            <li>Brownie com Sorvete - 6€</li>
+            <li>Mousse de Chocolate - 5€</li>
+            <li>Pudim de Leite - 4€</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Botão Cardápio Completo -->
+      <a href="cardapio.pdf" target="_blank" class="btn-cardapio">Ver Cardápio Completo</a>
+    </div>
+  </section>
+
+  <!-- Botão Voltar ao Início Fixo -->
+  <a href="#top" class="btn-voltar-fixo">⬆</a>
+
+  <!-- Botões Redes Sociais Fixos -->
+  <div class="social-fixed">
+    <a href="https://chat.whatsapp.com/J7DfK2fXmor1BsMnmJCfci" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.facebook.com/share/1CaumdfATz/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/_barzukka?igsh=MXkxbnU3NXRmc3cwZg==" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+
+</body>
+</html>

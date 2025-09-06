@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Bar Zukka - Portalegre</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background-color: #8B0000; /* Vermelho vinho inspirado no logo */
+    }
+
+    /* Navbar */
+nav {
+  background: hsl(0, 68%, 42%);
+  padding-top: 30px; /* Ajuste conforme a altura da navbar */
+  margin-top: -30px; /* Compensa o deslocamento do anchor */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+  
+
+
+
+nav img {
+  height: 50px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px; /* em vez de margin-left, mais flexível */
+
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #FFD700; /* Dourado do logo */
+  font-weight: bold;
+  transition: 0.3s;
+  white-space: nowrap; /* impede cortar as palavras */
+}
+
+nav ul li a:hover {
+  color: #fff;
+}
+
+
+
+
+
+    /* Hero Section */
+    header {
+      background: url('https://images.unsplash.com/photo-1600891964092-4316c288032e') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+      padding-top: 80px; /* Ajuste de acordo com a altura da navbar */
+  box-sizing: border-box;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    header h1, header p, header a, header img {
+      position: relative;
+      z-index: 1;
+    }
+
+    header img {
+      width: 150px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      color: #FFD700;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin: 10px 0 20px;
+    }
+
+    header a {
+      background: #FFD700;
+      color: #8B0000;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      background: #fff;
+      color: #8B0000;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <img src="logo.png" alt="Logo Bar Zukka">
+    <ul>
+      <li><a href="sobrebz.html">Sobre</a></li>
+      <li><a href="cardapiobz.html">Cardápio</a></li>
+      <li><a href="contatobz.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header>
+    <img src="logo.png" alt="Logo Restaurante Bar Zukka">
+    <h1>Restaurante Bar Zukka</h1>
+    <p>Portalegre - Tradição, sabor e qualidade</p>
+    <a href="cardapiobz.html">Ver Cardápio</a>
+  </header>
+
+</body>
+</html>
